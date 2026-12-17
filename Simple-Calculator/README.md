@@ -21,7 +21,7 @@ This is my first beginner-level C programming project. It is a simple calculator
 - Arithmetic Operators
 
 ## How to Run
-1. Open calculator.c in a C compiler.
+1. Open simple_calculator.c in a C compiler.
 2. Compile the program.
 3. Run the executable file.
 
