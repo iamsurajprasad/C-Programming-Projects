@@ -25,7 +25,12 @@ This is my first beginner-level C programming project. It is a simple calculator
 2. Compile the program.
 3. Run the executable file.
 
-## Author
--Suraj Prasad
--BCA Student
--Currently learning C Programming and Problem Solving
+Author
+
+Suraj Prasad
+
+BCA Student
+
+Beginner C Programmer
+
+Learning C Programming and Problem Solving
